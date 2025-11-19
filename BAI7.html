@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Tìm Kiếm Sản Phẩm</h1>
+
+    <form action="/search_products" method="get">
+        <label for="keyword">Từ khóa tìm kiếm:</label>
+        <br>
+        <input type="text" id="keyword" name="keyword" size="30">
+        <br><br>
+        <label for="product_type">Loại sản phẩm:</label>
+        <br>
+        <select id="product_type" name="product_type">
+            <option value="dientu" selected>Điện tử</option>
+            <option value="giadung">Gia dụng</option>
+            <option value="thoitrang">Thời trang</option>
+            <option value="khac">Khác</option>
+        </select>
+        <br><br>
+        <input type="submit" value="Tìm kiếm">
+    </form>
+</body>
+</html>
